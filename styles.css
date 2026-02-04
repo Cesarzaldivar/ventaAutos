@@ -1,0 +1,28 @@
+body {
+  height: 100vh;   /* ocupa toda la ventana */
+  margin: 0;       /* elimina márgenes por defecto */
+  background: linear-gradient(to bottom right, 
+    black, 
+    #2c3e50, 
+    #3498db
+  );
+}
+
+.card {
+  background: rgba(44, 62, 80, 0.85); /* gris oscuro con transparencia */
+  color: white;                       /* texto claro para contraste */
+  border: none;                       /* opcional: elimina borde */
+}
+
+button {
+  background-color: #3498db; /* azul que combina con tu gradiente */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  transition: transform 0.2s ease; /* animación suave */
+}
+
+button:active {
+  transform: scale(1.1); /* aumenta un 10% el tamaño */
+}
